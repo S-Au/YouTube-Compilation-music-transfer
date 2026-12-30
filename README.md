@@ -1,18 +1,17 @@
 # YouTube Mix to Spotify
 
-A lightweight, zero-cost web app that converts multi-song YouTube compilations (lo-fi mixes, DJ sets, indie playlists, study streams) into ready-to-play Spotify playlists—without using LLMs or paid audio recognition APIs.
+A lightweight, zero-cost web app that converts multi song YouTube compilations (lo-fi mixes, DJ sets, indie playlists, study streams) into ready to play Spotify playlists without using LLMs or paid audio recognition APIs.
 
 ## Why I Built This
 
-YouTube is full of great music compilations where dozens of tracks are stitched into a single video. Getting those songs into a daily Spotify rotation is usually a tedious manual process—especially when the uploader didn't include timestamps in the description.
+YouTube is great for finding new songs and is full of great music compilations where dozens of tracks are stitched into a single video. Getting those songs into a daily Spotify rotation is usually a tedious manual process especially when the uploader didn't include timestamps in the description.
 
-I built this tool to automate the entire workflow end-to-end:
+I built this tool to automate the entire workflow:
 
 1. **Fast & Free First:** Parse timestamped tracklists directly from the video description using deterministic regex rules (zero LLM token costs).
 2. **Audio Fallback:** When a video has no tracklist, automatically download the audio stream, slice short clips, and identify the songs via audio fingerprinting.
 3. **One-Click Export:** Match the tracks against Spotify's catalog, create a private playlist, and clearly surface any unmatched songs so nothing fails silently.
 
----
 
 ## How It Works
 
